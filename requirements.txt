@@ -1,1 +1,1 @@
-TensorFlow
+tensorflow>=2.16
